@@ -1,0 +1,31 @@
+<!-- templates/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask with JavaScript</title>
+</head>
+<body>
+    <h1>blackjack</h1>
+    <h3 id="player id">0</h3>
+
+    <h3 id="hand_title1">their hand:</h3>
+    <h3 id="their hand"></h3>
+    <h3 id="hand sepperator"> </h3>
+    <h3 id="hand_title2">your hand:</h3>
+    <h3 id="your hand"></h3>
+    <h2 id="win screen">You Win!</h2>
+
+    <h3 id="host wait">waiting for other player..</h3>
+    <input type="number" id="host id" placeholder="Enter the host id">
+    <h3 id="failed connecting">failed to connect to host</h3>
+    <button id="rematch">rematch</button>
+    <button id="quit host">quit</button>
+    <button id="Host">Host</button>
+    <button id="Join">Join</button>
+    <button id="Hit">hit</button>
+    <button id="Stand">Stand</button>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
